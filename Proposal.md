@@ -9,3 +9,4 @@ In this project, a normal bicycle is equipped with a series of sensors in order 
 * Buttons to allow easy user input
 * Joystick to behave as a computer mouse
 * Heartrate monitor
+* Bicycle
