@@ -5,7 +5,7 @@ Our problem was to actually make the entertainment dependent on the speed of the
 ### Goals
 As this problem is very open ended we were able to set our own goals. They included reading the rear wheel to determine speed, using a joystick on the right handle to control movements in the video game, using a button mounted on the left handle, and monitoring the user's heartrate for safety. 
 ## Approach
-
+Our first main goal we accomplished was using an optical wheel encoder to read the depressions in the brake disc in order to extrapolate speed. (PICTURE HERE) This allowed us to combine the ticks and circumference of the rear wheel to find the speed in meters per second. 
 ## Results
 
 ## Conclusion
